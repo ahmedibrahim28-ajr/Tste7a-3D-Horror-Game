@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👻 Tste7a
+# 👻 Tste7a Game
 
 **A first-person 3D horror game about the one thing every kid has lost: the football on the neighbor's roof.**
 
